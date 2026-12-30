@@ -1,0 +1,107 @@
+{
+  "url": "https://portal.cfx.re/assets/granted-assets",
+  "resources": {
+    "utk_map_ballroom": {
+      "name": "Alder Hall",
+      "latest": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "changes": {
+            "en": [
+              "First release."
+            ],
+            "tr": [
+              "İlk sürüm."
+            ]
+          }
+        }
+      ]
+    },
+    "utk_map_usedcars": {
+      "name": "Used Cars",
+      "latest": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "changes": {
+            "en": [
+              "First release."
+            ],
+            "tr": [
+              "İlk sürüm."
+            ]
+          }
+        }
+      ]
+    },
+    "utk_map_studio": {
+      "name": "The Banjo String",
+      "latest": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "changes": {
+            "en": [
+              "First release."
+            ],
+            "tr": [
+              "İlk sürüm."
+            ]
+          }
+        }
+      ]
+    },
+    "utk_map_vespvet": {
+      "name": "VesPooches",
+      "latest": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "changes": {
+            "en": [
+              "First release."
+            ],
+            "tr": [
+              "İlk sürüm."
+            ]
+          }
+        }
+      ]
+    },
+    "utk_map_doors": {
+      "name": "UTK map doors",
+      "latest": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "changes": {
+            "en": [
+              "First release."
+            ],
+            "tr": [
+              "İlk sürüm."
+            ]
+          }
+        }
+      ]
+    },
+    "utk_mapscripts": {
+      "name": "UTK map scripts",
+      "latest": "1.0.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "changes": {
+            "en": [
+              "First release."
+            ],
+            "tr": [
+              "İlk sürüm."
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

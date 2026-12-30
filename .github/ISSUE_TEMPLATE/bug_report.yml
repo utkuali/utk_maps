@@ -1,0 +1,62 @@
+name: Bug report
+description: Something in a map, its doors or the menu is not right.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please do not paste license keys, server addresses or any part of the files.
+  - type: dropdown
+    id: map
+    attributes:
+      label: Map
+      options:
+        - Alder Hall
+        - Used Cars
+        - The Banjo String
+        - VesPooches
+        - Menu, doors or something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: From the fxmanifest.lua of the resource, for example 1.0.0.
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Game build and server artifact
+      description: The number behind sv_enforceGameBuild in your server.cfg, and the artifact number from the server console or txAdmin.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Coordinates
+      description: Where you stood, if it is about the map itself.
+  - type: textarea
+    id: errors
+    attributes:
+      label: Errors
+      description: Anything from the server console and the F8 console around that time. Leave it empty if there was nothing.
+      render: text
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Drag files in here, or link a clip.
+  - type: textarea
+    id: others
+    attributes:
+      label: Other maps nearby
+      description: Other map resources on your server that change the same area.

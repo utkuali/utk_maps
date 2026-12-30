@@ -1,0 +1,29 @@
+name: Question or wish
+description: Anything else about installing or using a map, or something you would like it to have.
+labels: ["question"]
+body:
+  - type: dropdown
+    id: map
+    attributes:
+      label: Map
+      options:
+        - Alder Hall
+        - Used Cars
+        - The Banjo String
+        - VesPooches
+        - Menu, doors or something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: From the fxmanifest.lua of the resource, for example 1.0.0.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or wish
+    validations:
+      required: true
